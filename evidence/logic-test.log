@@ -1,0 +1,10 @@
+PASS flow
+PASS count
+PASS boundary
+PASS completion
+PASS noshoot
+PASS retry
+PASS visible
+PASS visual
+PASS consistency
+PASS medium

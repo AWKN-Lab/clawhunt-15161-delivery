@@ -1,0 +1,2123 @@
+{
+  "pid": "15161",
+  "runId": "f225a328-c180-4cb6-ac48-09049120c7e0",
+  "method": "真实浏览器输入（点击开始、WASD/Z探针、回车重试、空格射击、鼠标拖动移动），状态只读观测，不改游戏状态",
+  "hardTargets": {
+    "patternsMin": 4,
+    "aimedRequired": true,
+    "level2PeakVisibleMin": 40,
+    "level4PeakVisibleMin": 80,
+    "clearTimeRatioMin": 0.5
+  },
+  "peakDefinition": "visible-only 0<=x<=480,0<=y<=640",
+  "levelQuotas": [
+    2,
+    3,
+    3,
+    3,
+    3
+  ],
+  "peakByLevel": {
+    "1": 23,
+    "2": 69,
+    "3": 84,
+    "4": 109,
+    "5": 115
+  },
+  "transitions": [
+    {
+      "type": "collect",
+      "collected": 1,
+      "level": 1,
+      "quota": 2,
+      "gameElapsed": 12
+    },
+    {
+      "type": "collect",
+      "collected": 2,
+      "level": 1,
+      "quota": 2,
+      "gameElapsed": 16
+    },
+    {
+      "type": "level",
+      "from": 1,
+      "to": 2,
+      "collected": 2,
+      "fromQuota": 2,
+      "toQuota": 3,
+      "gameElapsed": 16
+    },
+    {
+      "type": "shot-level2-peak",
+      "visibleEbullets": 54
+    },
+    {
+      "type": "collect",
+      "collected": 3,
+      "level": 2,
+      "quota": 3,
+      "gameElapsed": 25
+    },
+    {
+      "type": "collect",
+      "collected": 4,
+      "level": 2,
+      "quota": 3,
+      "gameElapsed": 29
+    },
+    {
+      "type": "collect",
+      "collected": 5,
+      "level": 2,
+      "quota": 3,
+      "gameElapsed": 37
+    },
+    {
+      "type": "level",
+      "from": 2,
+      "to": 3,
+      "collected": 5,
+      "fromQuota": 3,
+      "toQuota": 3,
+      "gameElapsed": 37
+    },
+    {
+      "type": "collect",
+      "collected": 6,
+      "level": 3,
+      "quota": 3,
+      "gameElapsed": 48
+    },
+    {
+      "type": "collect",
+      "collected": 7,
+      "level": 3,
+      "quota": 3,
+      "gameElapsed": 54
+    },
+    {
+      "type": "collect",
+      "collected": 8,
+      "level": 3,
+      "quota": 3,
+      "gameElapsed": 55
+    },
+    {
+      "type": "level",
+      "from": 3,
+      "to": 4,
+      "collected": 8,
+      "fromQuota": 3,
+      "toQuota": 3,
+      "gameElapsed": 55
+    },
+    {
+      "type": "collect",
+      "collected": 9,
+      "level": 4,
+      "quota": 3,
+      "gameElapsed": 66
+    },
+    {
+      "type": "shot-level4-peak",
+      "visibleEbullets": 95,
+      "aimedVisible": 4
+    },
+    {
+      "type": "collect",
+      "collected": 10,
+      "level": 4,
+      "quota": 3,
+      "gameElapsed": 70
+    },
+    {
+      "type": "collect",
+      "collected": 11,
+      "level": 4,
+      "quota": 3,
+      "gameElapsed": 75
+    },
+    {
+      "type": "level",
+      "from": 4,
+      "to": 5,
+      "collected": 11,
+      "fromQuota": 3,
+      "toQuota": 3,
+      "gameElapsed": 75
+    },
+    {
+      "type": "collect",
+      "collected": 12,
+      "level": 5,
+      "quota": 3,
+      "gameElapsed": 85
+    },
+    {
+      "type": "collect",
+      "collected": 13,
+      "level": 5,
+      "quota": 3,
+      "gameElapsed": 90
+    },
+    {
+      "type": "collect",
+      "collected": 14,
+      "level": 5,
+      "quota": 3,
+      "gameElapsed": 94
+    }
+  ],
+  "canvasRect": {
+    "left": 0,
+    "top": 6,
+    "width": 560,
+    "height": 746.65625
+  },
+  "seed": "main",
+  "initial": {
+    "g": {
+      "status": "ready",
+      "level": 1,
+      "lives": 3,
+      "collected": 0,
+      "levelCollected": 0,
+      "timeLeft": 120,
+      "elapsed": 0,
+      "invuln": 0,
+      "shield": 0,
+      "failReason": ""
+    },
+    "player": [
+      240,
+      560
+    ],
+    "cores": [],
+    "enemies": [],
+    "ebullets": [],
+    "visible": 0,
+    "metrics": null,
+    "banner": "方向键 / WASD 移动，Z / 空格 射击\n鼠标拖动移动，点击或回车开始\n射击击破星核载体，收集全部 14 个星核通关\n星核不追踪、会消失，须主动拾取\n拾取星核得一层护盾",
+    "hud": "关卡 1/5   星核 0/14   时间 120s",
+    "lastEvent": null,
+    "lastCarrierRam": null,
+    "shieldRingVisible": false,
+    "minEnemyDist": 999,
+    "ringNearEnemyMax": 0,
+    "levelBanner": {
+      "text": "",
+      "width": 32
+    }
+  },
+  "inputProbe": {
+    "method": "真实输入：画布点击开始，W/A/S/D 各按住约0.45秒记位移，Z 按住约0.6秒记 shotsFired 增量",
+    "clickStart": {
+      "status": "playing",
+      "player": [
+        240,
+        560
+      ]
+    },
+    "moves": {
+      "W": {
+        "before": [
+          240,
+          560
+        ],
+        "after": [
+          240,
+          384
+        ],
+        "dx": 0,
+        "dy": -176
+      },
+      "A": {
+        "before": [
+          240,
+          384
+        ],
+        "after": [
+          59,
+          384
+        ],
+        "dx": -181,
+        "dy": 0
+      },
+      "S": {
+        "before": [
+          59,
+          384
+        ],
+        "after": [
+          59,
+          537
+        ],
+        "dx": 0,
+        "dy": 153
+      },
+      "D": {
+        "before": [
+          59,
+          537
+        ],
+        "after": [
+          203,
+          537
+        ],
+        "dx": 144,
+        "dy": 0
+      }
+    },
+    "zShoot": {
+      "shotsFiredBefore": 0,
+      "shotsFiredAfter": 8
+    }
+  },
+  "gameElapsedAtMainStart": 5.5,
+  "levelBanner": {
+    "text": "第 2 关 · 深蓝静默裂隙\n扇形散射 / 环形全向 / 双臂螺旋",
+    "width": 334
+  },
+  "level4BulletPatterns": [
+    "spiral",
+    "fan",
+    "ring",
+    "aimed"
+  ],
+  "level4AimedVisible": 4,
+  "shot06Quality": {
+    "minEnemyDist": 159,
+    "ringNearEnemyMax": 11,
+    "visibleEbullets": 95,
+    "aimedVisible": 4
+  },
+  "final": {
+    "g": {
+      "status": "won",
+      "level": 5,
+      "lives": 3,
+      "collected": 14,
+      "levelCollected": 3,
+      "timeLeft": 25.805800000000037,
+      "elapsed": 94.19420000000031,
+      "invuln": 0,
+      "shield": 1,
+      "failReason": ""
+    },
+    "player": [
+      377,
+      390
+    ],
+    "cores": [],
+    "enemies": [
+      [
+        106,
+        100,
+        0,
+        0,
+        "boss",
+        28,
+        0,
+        -1,
+        18.9,
+        0
+      ],
+      [
+        117,
+        517,
+        0,
+        0,
+        "weaver",
+        3,
+        0,
+        -1,
+        9.5,
+        0
+      ],
+      [
+        78,
+        421,
+        0,
+        0,
+        "scout",
+        1,
+        0,
+        -1,
+        6.4,
+        0
+      ],
+      [
+        245,
+        59,
+        0,
+        0,
+        "scout",
+        1,
+        0,
+        -1,
+        1.3,
+        0
+      ],
+      [
+        395,
+        -10,
+        0,
+        0,
+        "weaver",
+        2,
+        0,
+        -1,
+        0.4,
+        0
+      ]
+    ],
+    "ebullets": [
+      [
+        347,
+        500,
+        -9,
+        57,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        441,
+        505,
+        3,
+        58,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        -13,
+        -62,
+        -56,
+        -15,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        -28,
+        31,
+        -58,
+        -3,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        -24,
+        124,
+        -57,
+        9,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        0,
+        215,
+        -54,
+        20,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        42,
+        299,
+        -49,
+        31,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        101,
+        372,
+        -41,
+        41,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        173,
+        432,
+        -32,
+        48,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        257,
+        475,
+        -21,
+        54,
+        "ring",
+        0,
+        0,
+        -1,
+        6.9,
+        0
+      ],
+      [
+        83,
+        591,
+        -12,
+        63,
+        "spiral",
+        0,
+        0,
+        -1,
+        6.4,
+        0
+      ],
+      [
+        -41,
+        445,
+        -26,
+        67,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        9,
+        461,
+        -18,
+        70,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        60,
+        471,
+        -9,
+        71,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        112,
+        474,
+        0,
+        72,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        164,
+        471,
+        9,
+        71,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        216,
+        461,
+        18,
+        70,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        265,
+        445,
+        26,
+        67,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        313,
+        423,
+        35,
+        63,
+        "fan",
+        0,
+        0,
+        -1,
+        5.5,
+        0
+      ],
+      [
+        216,
+        711,
+        -6,
+        100,
+        "aimed",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        267,
+        712,
+        3,
+        100,
+        "aimed",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        318,
+        708,
+        12,
+        99,
+        "aimed",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        369,
+        700,
+        21,
+        98,
+        "aimed",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        419,
+        687,
+        29,
+        96,
+        "aimed",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        467,
+        670,
+        38,
+        93,
+        "aimed",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        514,
+        648,
+        46,
+        89,
+        "aimed",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        247,
+        574,
+        21,
+        61,
+        "spiral",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        367,
+        -46,
+        42,
+        -48,
+        "spiral",
+        0,
+        0,
+        -1,
+        5.4,
+        0
+      ],
+      [
+        366,
+        482,
+        48,
+        42,
+        "spiral",
+        0,
+        0,
+        -1,
+        4.7,
+        0
+      ],
+      [
+        191,
+        -34,
+        12,
+        -63,
+        "spiral",
+        0,
+        0,
+        -1,
+        4.7,
+        0
+      ],
+      [
+        416,
+        374,
+        63,
+        13,
+        "spiral",
+        0,
+        0,
+        -1,
+        3.8,
+        0
+      ],
+      [
+        75,
+        73,
+        -20,
+        -61,
+        "spiral",
+        0,
+        0,
+        -1,
+        3.8,
+        0
+      ],
+      [
+        -14,
+        518,
+        -42,
+        48,
+        "spiral",
+        0,
+        0,
+        -1,
+        3.8,
+        0
+      ],
+      [
+        318,
+        310,
+        61,
+        -20,
+        "spiral",
+        0,
+        0,
+        -1,
+        3,
+        0
+      ],
+      [
+        -29,
+        238,
+        -48,
+        -42,
+        "spiral",
+        0,
+        0,
+        -1,
+        3,
+        0
+      ],
+      [
+        83,
+        575,
+        -13,
+        63,
+        "spiral",
+        0,
+        0,
+        -1,
+        3,
+        0
+      ],
+      [
+        -24,
+        446,
+        -35,
+        63,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        -1,
+        457,
+        -26,
+        67,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        23,
+        465,
+        -18,
+        70,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        48,
+        469,
+        -9,
+        71,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        73,
+        471,
+        0,
+        72,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        98,
+        469,
+        9,
+        71,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        123,
+        465,
+        18,
+        70,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        147,
+        457,
+        26,
+        67,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        170,
+        446,
+        35,
+        63,
+        "fan",
+        0,
+        0,
+        -1,
+        2.5,
+        0
+      ],
+      [
+        238,
+        308,
+        43,
+        -48,
+        "spiral",
+        0,
+        0,
+        -1,
+        2.1,
+        0
+      ],
+      [
+        -13,
+        390,
+        -63,
+        -13,
+        "spiral",
+        0,
+        0,
+        -1,
+        2.1,
+        0
+      ],
+      [
+        184,
+        566,
+        20,
+        61,
+        "spiral",
+        0,
+        0,
+        -1,
+        2.1,
+        0
+      ],
+      [
+        39,
+        64,
+        -36,
+        -53,
+        "spiral",
+        0,
+        0,
+        -1,
+        1.3,
+        0
+      ],
+      [
+        52,
+        228,
+        -27,
+        58,
+        "spiral",
+        0,
+        0,
+        -1,
+        1.3,
+        0
+      ],
+      [
+        188,
+        134,
+        64,
+        -5,
+        "spiral",
+        0,
+        0,
+        -1,
+        1.3,
+        0
+      ],
+      [
+        171,
+        381,
+        13,
+        -63,
+        "spiral",
+        0,
+        0,
+        -1,
+        1.3,
+        0
+      ],
+      [
+        61,
+        503,
+        -61,
+        20,
+        "spiral",
+        0,
+        0,
+        -1,
+        1.3,
+        0
+      ],
+      [
+        222,
+        537,
+        48,
+        43,
+        "spiral",
+        0,
+        0,
+        -1,
+        1.3,
+        0
+      ],
+      [
+        376,
+        -28,
+        -13,
+        -57,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        354,
+        -21,
+        -24,
+        -53,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        335,
+        -9,
+        -34,
+        -47,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        318,
+        6,
+        -43,
+        -38,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        305,
+        24,
+        -50,
+        -29,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        296,
+        45,
+        -55,
+        -17,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        292,
+        67,
+        -58,
+        -6,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        292,
+        89,
+        -58,
+        7,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        297,
+        111,
+        -55,
+        18,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        306,
+        132,
+        -50,
+        29,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        320,
+        150,
+        -43,
+        39,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        336,
+        165,
+        -34,
+        47,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        356,
+        176,
+        -23,
+        53,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        377,
+        183,
+        -12,
+        57,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        400,
+        185,
+        0,
+        58,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        422,
+        182,
+        13,
+        57,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        443,
+        175,
+        24,
+        53,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        463,
+        164,
+        34,
+        47,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        479,
+        149,
+        43,
+        38,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        493,
+        130,
+        50,
+        29,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        501,
+        110,
+        55,
+        17,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        506,
+        88,
+        58,
+        6,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        506,
+        65,
+        58,
+        -7,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        501,
+        43,
+        55,
+        -18,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        492,
+        23,
+        50,
+        -29,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        478,
+        5,
+        43,
+        -39,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        461,
+        -10,
+        34,
+        -47,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        442,
+        -21,
+        23,
+        -53,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        420,
+        -28,
+        12,
+        -57,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        398,
+        -30,
+        0,
+        -58,
+        "ring",
+        0,
+        0,
+        -1,
+        1.1,
+        0
+      ],
+      [
+        103,
+        477,
+        -20,
+        -61,
+        "spiral",
+        0,
+        0,
+        -1,
+        0.4,
+        0
+      ],
+      [
+        87,
+        553,
+        -43,
+        47,
+        "spiral",
+        0,
+        0,
+        -1,
+        0.4,
+        0
+      ],
+      [
+        160,
+        529,
+        63,
+        14,
+        "spiral",
+        0,
+        0,
+        -1,
+        0.4,
+        0
+      ],
+      [
+        232,
+        103,
+        -35,
+        63,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        235,
+        105,
+        -26,
+        67,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        238,
+        106,
+        -18,
+        70,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        242,
+        107,
+        -9,
+        71,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        245,
+        107,
+        0,
+        72,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        249,
+        107,
+        9,
+        71,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        252,
+        106,
+        18,
+        70,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        255,
+        105,
+        26,
+        67,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ],
+      [
+        258,
+        103,
+        35,
+        63,
+        "fan",
+        0,
+        0,
+        -1,
+        0.1,
+        0
+      ]
+    ],
+    "visible": 65,
+    "metrics": {
+      "peakByLevel": {
+        "1": 23,
+        "2": 69,
+        "3": 84,
+        "4": 109,
+        "5": 115
+      },
+      "peakDefinition": "visible-only 0<=x<=480,0<=y<=640",
+      "patternsSeen": [
+        "fan",
+        "spiral",
+        "ring",
+        "aimed"
+      ],
+      "enemyTypesSeen": [
+        "scout",
+        "weaver",
+        "bulwark",
+        "elite",
+        "boss"
+      ],
+      "coreFormsSeen": [
+        "diamond",
+        "hex",
+        "star",
+        "orb",
+        "prism"
+      ],
+      "shotsFired": 1024,
+      "shotsHit": 280,
+      "carriersRetreated": 0,
+      "coresExpired": 0,
+      "shieldBlocks": 6,
+      "carrierShieldHits": 0,
+      "maxCombo": 19,
+      "finalScore": 15100,
+      "events": [
+        {
+          "type": "level-start",
+          "elapsed": 0,
+          "level": 1,
+          "collected": 0,
+          "quota": 2
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 2.2,
+          "level": 1,
+          "collected": 0,
+          "coreIndex": 0,
+          "carriersOnScreen": 1,
+          "quota": 2
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 9.1,
+          "level": 1,
+          "collected": 0,
+          "coreIndex": 1,
+          "carriersOnScreen": 1,
+          "quota": 2
+        },
+        {
+          "type": "collect",
+          "elapsed": 11.4,
+          "level": 1,
+          "collected": 1,
+          "coreIndex": 0,
+          "levelCollected": 1,
+          "quota": 2
+        },
+        {
+          "type": "collect",
+          "elapsed": 16.2,
+          "level": 1,
+          "collected": 2,
+          "coreIndex": 1,
+          "levelCollected": 0,
+          "quota": 2
+        },
+        {
+          "type": "level-clear",
+          "elapsed": 16.2,
+          "level": 2,
+          "collected": 2,
+          "from": 1,
+          "to": 2,
+          "quota": 2
+        },
+        {
+          "type": "level-start",
+          "elapsed": 16.2,
+          "level": 2,
+          "collected": 2,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 18.2,
+          "level": 2,
+          "collected": 2,
+          "coreIndex": 2,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 22.2,
+          "level": 2,
+          "collected": 2,
+          "coreIndex": 3,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 25.2,
+          "level": 2,
+          "collected": 3,
+          "coreIndex": 2,
+          "levelCollected": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 26.2,
+          "level": 2,
+          "collected": 3,
+          "coreIndex": 4,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 28.9,
+          "level": 2,
+          "collected": 4,
+          "coreIndex": 3,
+          "levelCollected": 2,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 37,
+          "level": 2,
+          "collected": 5,
+          "coreIndex": 4,
+          "levelCollected": 0,
+          "quota": 3
+        },
+        {
+          "type": "level-clear",
+          "elapsed": 37,
+          "level": 3,
+          "collected": 5,
+          "from": 2,
+          "to": 3,
+          "quota": 3
+        },
+        {
+          "type": "level-start",
+          "elapsed": 37,
+          "level": 3,
+          "collected": 5,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 39,
+          "level": 3,
+          "collected": 5,
+          "coreIndex": 5,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 43.1,
+          "level": 3,
+          "collected": 5,
+          "coreIndex": 6,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 47.1,
+          "level": 3,
+          "collected": 5,
+          "coreIndex": 7,
+          "carriersOnScreen": 2,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 47.2,
+          "level": 3,
+          "collected": 6,
+          "coreIndex": 5,
+          "levelCollected": 1,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 54,
+          "level": 3,
+          "collected": 7,
+          "coreIndex": 7,
+          "levelCollected": 2,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 55.1,
+          "level": 3,
+          "collected": 8,
+          "coreIndex": 6,
+          "levelCollected": 0,
+          "quota": 3
+        },
+        {
+          "type": "level-clear",
+          "elapsed": 55.1,
+          "level": 4,
+          "collected": 8,
+          "from": 3,
+          "to": 4,
+          "quota": 3
+        },
+        {
+          "type": "level-start",
+          "elapsed": 55.1,
+          "level": 4,
+          "collected": 8,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 57.2,
+          "level": 4,
+          "collected": 8,
+          "coreIndex": 8,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 61.7,
+          "level": 4,
+          "collected": 8,
+          "coreIndex": 9,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 65.1,
+          "level": 4,
+          "collected": 9,
+          "coreIndex": 8,
+          "levelCollected": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 66.2,
+          "level": 4,
+          "collected": 9,
+          "coreIndex": 10,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 69.3,
+          "level": 4,
+          "collected": 10,
+          "coreIndex": 9,
+          "levelCollected": 2,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 75.3,
+          "level": 4,
+          "collected": 11,
+          "coreIndex": 10,
+          "levelCollected": 0,
+          "quota": 3
+        },
+        {
+          "type": "level-clear",
+          "elapsed": 75.3,
+          "level": 5,
+          "collected": 11,
+          "from": 4,
+          "to": 5,
+          "quota": 3
+        },
+        {
+          "type": "level-start",
+          "elapsed": 75.3,
+          "level": 5,
+          "collected": 11,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 77.4,
+          "level": 5,
+          "collected": 11,
+          "coreIndex": 11,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 82.3,
+          "level": 5,
+          "collected": 11,
+          "coreIndex": 12,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 84.9,
+          "level": 5,
+          "collected": 12,
+          "coreIndex": 11,
+          "levelCollected": 1,
+          "quota": 3
+        },
+        {
+          "type": "carrier-spawn",
+          "elapsed": 87.5,
+          "level": 5,
+          "collected": 12,
+          "coreIndex": 13,
+          "carriersOnScreen": 1,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 89.5,
+          "level": 5,
+          "collected": 13,
+          "coreIndex": 12,
+          "levelCollected": 2,
+          "quota": 3
+        },
+        {
+          "type": "collect",
+          "elapsed": 94.2,
+          "level": 5,
+          "collected": 14,
+          "coreIndex": 13,
+          "levelCollected": 3,
+          "quota": 3
+        }
+      ],
+      "maxCarriersOnScreen": 2,
+      "carrierCapBlocks": 0,
+      "coreExpireReasons": []
+    },
+    "banner": "用时 94 秒\n收集 14/14\n剩余生命 3\n总分 15100  ·  最高连击 19\n\n点击或回车重试",
+    "hud": "关卡 5/5   星核 14/14   时间 26s   护盾",
+    "lastEvent": {
+      "type": "shield-block",
+      "elapsed": 87.8,
+      "lives": 3,
+      "shield": 0,
+      "collected": 12
+    },
+    "lastCarrierRam": null,
+    "shieldRingVisible": false,
+    "minEnemyDist": 104,
+    "ringNearEnemyMax": 5,
+    "levelBanner": {
+      "text": "",
+      "width": 32
+    }
+  },
+  "peakSource": "metrics.peakByLevel 游戏内逐帧场内可见弹计数（唯一口径，bot 不再抽样另计）",
+  "realSeconds": 89,
+  "clearTimeRatio": 0.784951666666667,
+  "realToGameRatio": 1,
+  "bundleSha256": "5f0fc09281a395c377e3be002231b7fea0b9d9bc8fd1f88b8cfca344398d90ad",
+  "shots": {
+    "level2Peak": true,
+    "level4Peak": true
+  },
+  "retry": {
+    "status": "playing",
+    "collected": 0,
+    "level": 1,
+    "lives": 3,
+    "timeLeft": 119,
+    "shield": 0,
+    "elapsed": 0.5,
+    "invuln": 0,
+    "levelCollected": 0,
+    "visibleEbullets": 0,
+    "enemies": 3,
+    "cores": 0,
+    "exceptions": []
+  },
+  "failure": {
+    "status": "lost",
+    "lives": 0,
+    "failReason": "生命归零",
+    "banner": "生命归零\n收集 0/14\n总分 0  ·  最高连击 0\n\n点击或回车重试",
+    "gameElapsed": 6
+  },
+  "retryAfterFailure": {
+    "method": "mouse-click",
+    "status": "playing",
+    "collected": 0,
+    "level": 1,
+    "lives": 3,
+    "timeLeft": 119,
+    "shield": 0,
+    "elapsed": 0.8,
+    "invuln": 0,
+    "visibleEbullets": 0,
+    "exceptions": []
+  },
+  "branchProbe": {
+    "method": "真实输入分支探针（鼠标拖动+空格射击），状态只读观测，不改状态、不作弊通关",
+    "phases": [
+      {
+        "name": "carrier-retreat",
+        "gameElapsed": 16,
+        "collected": 0,
+        "lives": 2,
+        "carriersRetreated": 1,
+        "coresExpired": 0,
+        "shieldBlocks": 0,
+        "carrierShieldHits": 0,
+        "retreatBefore": {
+          "carrierAge": 11.7,
+          "carrierCoreIndex": 0,
+          "carriersRetreated": 0,
+          "coresOnField": 0,
+          "collected": 0,
+          "gameElapsed": 14
+        },
+        "retreatAfter": {
+          "carriersRetreated": 1,
+          "coresOnField": 0,
+          "collected": 0,
+          "carrierRetreating": true,
+          "lastEvent": {
+            "type": "carrier-retreat",
+            "elapsed": 16,
+            "collected": 0,
+            "coresOnField": 0,
+            "carrierCoreIndex": 0
+          }
+        }
+      },
+      {
+        "name": "core-expired",
+        "gameElapsed": 30,
+        "collected": 0,
+        "lives": 2,
+        "carriersRetreated": 1,
+        "coresExpired": 1,
+        "shieldBlocks": 0,
+        "carrierShieldHits": 0,
+        "expireBefore": {
+          "coresOnField": 1,
+          "coreAge": 9.5,
+          "coreY": 469,
+          "coreIndex": 1,
+          "coresExpired": 0,
+          "collected": 0,
+          "gameElapsed": 29
+        },
+        "expireAfter": {
+          "coresExpired": 1,
+          "coresOnField": 0,
+          "collected": 0,
+          "lastEvent": {
+            "type": "core-expired",
+            "elapsed": 30.3,
+            "collected": 0,
+            "coreIndex": 1,
+            "reason": "lifetime-11s",
+            "coreAge": 11.1
+          }
+        }
+      },
+      {
+        "name": "carrier-ram",
+        "gameElapsed": 43,
+        "collected": 1,
+        "lives": 2,
+        "carriersRetreated": 1,
+        "coresExpired": 1,
+        "shieldBlocks": 1,
+        "carrierShieldHits": 1,
+        "ramBefore": {
+          "collected": 1,
+          "coresOnField": 0,
+          "carrierCoreIndex": 1,
+          "carrierHp": 1,
+          "lives": 2,
+          "shield": 1,
+          "carrierShieldHits": 0,
+          "distToCarrier": 0,
+          "gameElapsed": 42,
+          "source": "impact-record"
+        },
+        "ramAfter": {
+          "collected": 1,
+          "coresOnField": 0,
+          "carrierShieldHits": 1,
+          "lives": 2,
+          "shield": 0,
+          "carrierAlive": true,
+          "lastCarrierRam": {
+            "elapsed": 42.2,
+            "collected": 1,
+            "coresOnField": 0,
+            "carrierCoreIndex": 1,
+            "carrierHp": 1,
+            "carrierAlive": true,
+            "livesBefore": 2,
+            "shieldBefore": 1
+          },
+          "lastEvent": {
+            "type": "shield-block",
+            "elapsed": 42.2,
+            "lives": 2,
+            "shield": 0,
+            "collected": 1
+          }
+        }
+      },
+      {
+        "name": "shield-block",
+        "gameElapsed": 64,
+        "collected": 2,
+        "lives": 1,
+        "carriersRetreated": 1,
+        "coresExpired": 1,
+        "shieldBlocks": 2,
+        "carrierShieldHits": 1,
+        "livesWithShield": 1,
+        "livesAfterBlock": 1,
+        "shieldBefore": {
+          "shield": 1,
+          "lives": 1,
+          "collected": 2,
+          "shieldRingVisible": true,
+          "gameElapsed": 56
+        },
+        "shieldAfter": {
+          "shield": 0,
+          "lives": 1,
+          "shieldBlocks": 2,
+          "lastEvent": {
+            "type": "shield-block",
+            "elapsed": 63.5,
+            "lives": 1,
+            "shield": 0,
+            "collected": 2
+          }
+        }
+      },
+      {
+        "name": "timeout-failure",
+        "gameElapsed": 120,
+        "collected": 5,
+        "lives": 1,
+        "carriersRetreated": 4,
+        "coresExpired": 2,
+        "shieldBlocks": 4,
+        "carrierShieldHits": 1
+      }
+    ],
+    "timeout": {
+      "status": "lost",
+      "failReason": "时限耗尽",
+      "gameElapsed": 120,
+      "collected": 5,
+      "lives": 1,
+      "banner": "时限耗尽\n收集 5/14\n总分 2300  ·  最高连击 6\n\n点击或回车重试"
+    }
+  },
+  "exceptions": []
+}
